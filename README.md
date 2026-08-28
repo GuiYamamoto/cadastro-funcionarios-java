@@ -54,7 +54,6 @@ src/
 ## 🚀 Próximos passos (ideias para evoluir o projeto)
 
 - [ ] Validação de dados (impedir números no nome, validar formato de e-mail)
-- [ ] Formatação de salário como moeda (R$)
 - [ ] Editar e remover funcionário
 - [ ] Persistir os dados em arquivo ou banco de dados
 - [ ] Tratamento de exceções para entradas inválidas
