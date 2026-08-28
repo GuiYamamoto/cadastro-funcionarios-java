@@ -37,7 +37,7 @@ src/
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/seu-usuario/nome-do-repositorio.git
+   git clone https://github.com/GuiYamamoto/cadastro-funcionarios-java.git
    ```
 2. Abra o projeto na sua IDE de preferência (IntelliJ, Eclipse, VS Code)
 3. Execute a classe `CadastroFuncionarios.java`
